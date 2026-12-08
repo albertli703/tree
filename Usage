@@ -6,3 +6,5 @@ Move tree.html and tree_data.json in same folder
 Open tree.html
 python -m http.server 8000
 http://localhost:8000/tree.html
+
+run pywalk.py if export csv only 
